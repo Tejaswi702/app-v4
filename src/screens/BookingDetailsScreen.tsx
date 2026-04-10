@@ -493,7 +493,7 @@ export default function BookingDetailsScreen({ route }: Props) {
         )}
 
         {/* CANCEL BUTTON */}
-        {booking.work_status !== 'CANCELLED' && booking.work_status !== 'COMPLETED' && booking.payment_status !== 'failed' && booking.work_status !== 'PAYMENT FAILED' ? (
+        {booking.work_status !== 'CANCELLED' && booking.work_status !== 'COMPLETED' && booking.payment_status !== 'failed' && booking.work_status !== 'PAYMENT FAILED' && !booking.assigned_staff_email ? (
           <View>
             <TouchableOpacity
               style={[

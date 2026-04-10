@@ -171,7 +171,10 @@ export default function MyBookingsScreen() {
                 </Text>
               }
               renderItem={({ item: b }) => (
-                <View style={[styles.card, { backgroundColor: theme.background, borderColor: theme.border }]}>
+                <Pressable
+                  onPress={() => navigation.navigate("BookingDetails", { booking: b })}
+                  style={[styles.card, { backgroundColor: theme.background, borderColor: theme.border }]}
+                >
                   <View style={styles.cardHeader}>
                     <Text style={[styles.name, { color: theme.text }]}>{b.customer_name}</Text>
                     <View
@@ -205,13 +208,12 @@ export default function MyBookingsScreen() {
                     {b.booking_date} {t("bookings.at")} {b.booking_time}
                   </Text>
                   <Text style={[styles.meta, { color: theme.textLight }]}>{t("bookings.total")}: ₹{b.total_amount}</Text>
-                  <Pressable
+                  <View
                     style={[styles.viewBtn, { backgroundColor: theme.primary }]}
-                    onPress={() => navigation.navigate("BookingDetails", { booking: b })}
                   >
                     <Text style={[styles.viewText, { color: isDark ? theme.background : "#000" }]}>{t("bookings.view")}</Text>
-                  </Pressable>
-                </View>
+                  </View>
+                </Pressable>
               )}
             />
           </View>

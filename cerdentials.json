@@ -1,0 +1,10 @@
+{
+    "android": {
+        "keystore": {
+            "keystorePath": "C:\\Users\\tejaa\\Downloads\\@krishnaak1__The-Neatify-Team-keystore-backup\\@krishnaak1__The-Neatify-Team-keystore.bak.jks",
+            "keystorePassword": "a3ec4fdf15006db9538eccf059506d87",
+            "keyAlias": "55c23af1abe211dc0a15320282c4a534",
+            "keyPassword": "de7e5f90c62fc1ede590828958dea45e"
+        }
+    }
+}
